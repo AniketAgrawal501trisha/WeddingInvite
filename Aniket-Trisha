@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Invitation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="envelope" onclick="openEnvelope()">
+  <div class="envelope-content">
+    <h2>Welcome</h2>
+    <p>Tap to Open Invitation</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
